@@ -7,3 +7,7 @@ https://sunosaver.com/  //每天下载五个
 https://sunodown.com/  //每天下载五个
 
 https://masteraudio.pro/mastering  //在线编辑可下载
+https://www.musegen.ai/suno-downloader
+https://sunodownload.io/zh/
+https://suno-down.com/
+https://neuralanalog.com/download-suno

@@ -11,3 +11,10 @@ https://www.musegen.ai/suno-downloader
 https://sunodownload.io/zh/
 https://suno-down.com/
 https://neuralanalog.com/download-suno
+https://sunodownload.io/zh/openmusic-downloader/      //很多平台都能下载
+
+AI的平台：
+https://www.mureka.ai/
+https://acemusic.ai/create/       //暂没方法下载，可以考虑商业加入
+
+https://www.openmusic.ai/zh
